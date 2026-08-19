@@ -1,0 +1,204 @@
+================================================================================
+PRD - PRODUCT REQUIREMENTS DOCUMENT
+Mini Projeto: Relatório de Ordens de Serviço de Saneamento Básico
+Integração Pentaho Data Integration (PDI/Kettle) + Pentaho Report Designer (PRD)
+================================================================================
+
+1. INFORMAÇÕES GERAIS
+--------------------------------------------------------------------------------
+Nome do projeto : Painel de Ordens de Serviço - Saneamento Básico
+Versão do doc   : 1.0
+Data            : 14/08/2026
+Autor           : (a preencher pelo responsável do treinamento)
+Status          : Aprovado para execução (uso didático / portfólio)
+
+Ferramentas envolvidas:
+  - Pentaho Data Integration (PDI / Kettle) - versão 9.x ou 10.x
+  - Pentaho Report Designer (PRD) - versão 9.x ou 10.x
+  - Fonte de dados: arquivo Excel/CSV com dados sintéticos (anexo ao projeto)
+
+
+2. CONTEXTO E PROBLEMA
+--------------------------------------------------------------------------------
+Companhias de saneamento básico (água e esgoto) registram diariamente ordens de
+serviço (OS) abertas por reclamações ou solicitações de munícipes: vazamentos,
+falta d'água, entupimentos de rede de esgoto, entre outros. A gestão operacional
+precisa de um relatório consolidado, atualizado a partir de uma planilha bruta,
+que mostre volume de chamados, tempo médio de atendimento (SLA), custo de reparo
+e indicadores de cobertura por município/região.
+
+Este mini projeto tem finalidade DIDÁTICA: seu objetivo central não é o dado em
+si, mas treinar a integração ponta a ponta PDI -> PRD, exercitando os recursos
+básicos de ambas as ferramentas.
+
+
+3. OBJETIVO DO PRODUTO
+--------------------------------------------------------------------------------
+Construir um pipeline simples e um relatório profissional que demonstrem:
+
+  a) Carga de dados brutos (Excel/CSV) via PDI (transformação .ktr);
+  b) Tratamentos básicos de qualidade e enriquecimento dos dados (transformação);
+  c) Orquestração da carga por meio de um Job (.kjb) do PDI, gerando uma saída
+     consumível (tabela em banco H2/SQLite, ou arquivo processado);
+  d) Um relatório em PRD (.prproct) consumindo essa saída, aplicando os
+     principais recursos de report design: grupos, subtotais, parâmetros,
+     fórmulas, gráfico, cabeçalho/rodapé com paginação, formatação condicional
+     e (opcional) subrelatório.
+
+
+4. OBJETIVOS DE APRENDIZAGEM (NÃO FUNCIONAIS)
+--------------------------------------------------------------------------------
+NF1. Praticar leitura de arquivo Excel/CSV como step de entrada no PDI.
+NF2. Praticar steps de transformação de dados: Select Values, Filter Rows,
+     Calculator, String Operations, Value Mapper, Sort Rows, Group By,
+     Stream Lookup / Database Lookup.
+NF3. Praticar orquestração via Job (.kjb): sequência de transformações,
+     tratamento de erro simples (e-mail ou log), sucesso/falha.
+NF4. Praticar a criação de uma conexão de dados no PRD apontando para a saída
+     do PDI (tabela H2/SQLite ou o próprio arquivo processado via step "Table
+     Output").
+NF5. Praticar os principais elementos visuais do PRD: Page Header/Footer,
+     Report Header/Footer, Group Header/Footer, campos calculados (fórmulas
+     OpenFormula), parâmetros de filtro, gráfico nativo, numeração de página,
+     linhas zebradas, formatação condicional (style-expression).
+
+
+5. ESCOPO
+--------------------------------------------------------------------------------
+DENTRO DO ESCOPO:
+  - Um único domínio de dados: ordens de serviço de saneamento (água/esgoto).
+  - Uma transformação PDI de carga + limpeza + enriquecimento.
+  - Um job PDI simples orquestrando a transformação (com checagem de sucesso).
+  - Um relatório PRD com 1 relatório mestre (podendo ter 1 subrelatório opcional).
+  - Parametrização simples (filtro por município e/ou por período).
+
+FORA DO ESCOPO:
+  - Agendamento em produção (Pentaho Server / Carte) - citado apenas como
+    "próximos passos".
+  - Autenticação, segurança e múltiplos usuários.
+  - Grande volume de dados / performance tuning avançado.
+  - Dashboards interativos (CDE) - fora do escopo do PRD clássico.
+
+
+6. PERSONAS / PÚBLICO-ALVO
+--------------------------------------------------------------------------------
+  - Analista de BI em treinamento (usuário principal executando o projeto).
+  - Gestor operacional da companhia de saneamento (usuário final fictício do
+    relatório, que precisa visualizar indicadores por município e período).
+
+
+7. FONTE DE DADOS
+--------------------------------------------------------------------------------
+Arquivo: saneamento_dados_sinteticos.xlsx (também disponível como CSV)
+
+Aba "ordens_servico" (tabela fato, ~320 registros):
+  id_ordem, data_abertura, data_conclusao, municipio, bairro, tipo_servico
+  (Água/Esgoto), tipo_ocorrencia, status (Concluída/Em Andamento/Cancelada),
+  tecnico_responsavel, custo_reparo_rs, avaliacao_cliente (1-5, pode ser vazio),
+  reincidencia (Sim/Não)
+
+Aba "municipios" (tabela de apoio/lookup, 10 registros):
+  municipio, regiao, uf, populacao, cobertura_agua_pct, cobertura_esgoto_pct
+
+Esta segunda aba foi incluída propositalmente para permitir o uso do step de
+"Stream Lookup" no PDI, enriquecendo a tabela fato com região e indicadores de
+cobertura do município.
+
+
+8. REQUISITOS FUNCIONAIS (RF)
+--------------------------------------------------------------------------------
+RF01 - O PDI deve ler a aba "ordens_servico" do Excel (ou o CSV equivalente).
+RF02 - O PDI deve tratar tipos de dados (datas, números, strings) e valores
+       nulos (ex.: data_conclusao vazia para OS em andamento).
+RF03 - O PDI deve calcular o campo derivado "sla_dias" = data_conclusao -
+       data_abertura (quando concluída).
+RF04 - O PDI deve classificar o campo derivado "faixa_sla" (ex.: "Até 3 dias",
+       "4 a 7 dias", "8 a 15 dias", "Acima de 15 dias") usando Value Mapper
+       ou Filter Rows encadeados.
+RF05 - O PDI deve enriquecer cada OS com "regiao" e "cobertura_agua_pct" /
+       "cobertura_esgoto_pct" via lookup na tabela municípios.
+RF06 - O PDI deve gravar a saída tratada em uma tabela de um banco local
+       (H2 ou SQLite) e/ou em um novo arquivo (CSV/Excel) que sirva de fonte
+       para o PRD.
+RF07 - O Job do PDI deve orquestrar: (1) checagem/limpeza de saída anterior,
+       (2) execução da transformação, (3) log de sucesso/erro, (4) (opcional)
+       notificação por e-mail simulada ou escrita em arquivo de log.
+RF08 - O PRD deve conectar-se à saída gerada pelo PDI (JDBC para H2/SQLite ou
+       leitura do arquivo processado via Table Input / Data Factory CSV).
+RF09 - O relatório deve possuir Cabeçalho de Página com logotipo/título e
+       Rodapé de Página com número de página e data de geração.
+RF10 - O relatório deve agrupar os dados por "regiao" e por "municipio",
+       exibindo subtotal de quantidade de OS e custo total por grupo.
+RF11 - O relatório deve exibir ao menos 1 gráfico (ex.: coluna com quantidade
+       de OS por tipo_servico, ou pizza com distribuição por status).
+RF12 - O relatório deve conter ao menos 1 parâmetro de filtro (ex.: município
+       ou intervalo de datas) refletido no título do relatório.
+RF13 - O relatório deve aplicar formatação condicional (ex.: destacar em
+       vermelho OS com sla_dias > 15 ou status = "Cancelada").
+RF14 - O relatório deve possuir um Resumo Executivo (Report Header) com KPIs
+       agregados: total de OS, % concluídas, custo total, SLA médio.
+RF15 - (Opcional / estender) Um subrelatório detalhando as OS de um município
+       selecionado.
+
+
+9. REQUISITOS NÃO FUNCIONAIS
+--------------------------------------------------------------------------------
+RNF01 - O relatório deve poder ser exportado em PDF e Excel a partir do PRD.
+RNF02 - O pipeline (Job + Transformação) deve ser reexecutável sem erros
+        (idempotente) - ao rodar de novo, a saída deve ser recriada/sobrescrita.
+RNF03 - Nomeação de steps, hops, variáveis e elementos do relatório deve ser
+        clara e em português, facilitando o entendimento didático.
+RNF04 - O projeto deve funcionar 100% local (sem depender de servidor Pentaho).
+
+
+10. ARQUITETURA (VISÃO GERAL DO FLUXO)
+--------------------------------------------------------------------------------
+  [Excel/CSV "ordens_servico"] --+
+                                  |--> [Transformação PDI .ktr] --> [Saída:
+  [Excel "municipios" - lookup]--+      tabela H2/SQLite ou arquivo         
+                                         "fato_os_saneamento"]
+                                              |
+                                              v
+                                    [Job PDI .kjb orquestra a execução,
+                                     checagens e logs]
+                                              |
+                                              v
+                                 [Pentaho Report Designer .prpt consome a
+                                  saída via conexão JDBC/CSV e gera o
+                                  relatório final em PDF/Excel/HTML]
+
+
+11. CRITÉRIOS DE ACEITE (DEFINITION OF DONE DO PRODUTO)
+--------------------------------------------------------------------------------
+  [ ] Transformação PDI executa sem erros e gera a saída esperada.
+  [ ] Job PDI orquestra a transformação e registra log de execução.
+  [ ] Relatório PRD abre e renderiza sem erros de fonte de dados.
+  [ ] Relatório contém: cabeçalho/rodapé, agrupamento com subtotal, 1 gráfico,
+      1 parâmetro funcional, 1 formatação condicional e KPIs no cabeçalho do
+      relatório.
+  [ ] Exportação em PDF validada visualmente (sem quebras de layout).
+  [ ] Documentação SPEC com backlog e sprints entregue em separado.
+
+
+12. RISCOS E MITIGAÇÕES
+--------------------------------------------------------------------------------
+  - Risco: incompatibilidade de driver JDBC (H2) entre PDI e PRD.
+    Mitigação: usar a mesma versão de driver H2 em ambas as ferramentas, ou
+    optar pela alternativa mais simples de saída em CSV lido via Data Factory.
+  - Risco: datas nulas (OS em andamento) quebrando cálculo de SLA.
+    Mitigação: uso de "Filter Rows" antes do "Calculator", tratando nulos.
+  - Risco: usuário iniciante se perder na quantidade de steps do PDI.
+    Mitigação: transformação enxuta (etapas mínimas), nomes descritivos e
+    comentários (notes) no canvas.
+
+
+13. PRÓXIMOS PASSOS (FORA DO ESCOPO DESTE MINI PROJETO)
+--------------------------------------------------------------------------------
+  - Publicar a transformação/job no Pentaho Server e agendar execução.
+  - Publicar o relatório no BA Server para acesso via navegador.
+  - Adicionar dashboard interativo (CDE) complementando o PRD.
+  - Ampliar a base sintética para múltiplos anos e mais municípios.
+
+================================================================================
+FIM DO DOCUMENTO
+================================================================================

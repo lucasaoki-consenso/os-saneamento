@@ -1,0 +1,321 @@
+﻿id_ordem;data_abertura;data_conclusao;municipio;bairro;tipo_servico;tipo_ocorrencia;status;tecnico_responsavel;custo_reparo_rs;avaliacao_cliente;reincidencia
+OS-202500316;02/01/2025;16/01/2025;Igarassu;Centro;Água;Qualidade da água;Concluída;Roberto Silva;106.14;;Não
+OS-202500030;05/01/2025;15/01/2025;Petrolina;Vila Mocó;Esgoto;Entupimento de rede;Concluída;Marcos Vinícius;678.05;;Não
+OS-202500220;06/01/2025;12/01/2025;Caruaru;Indianópolis;Esgoto;Ligação irregular de esgoto;Concluída;Juliana Costa;526.38;;Não
+OS-202500250;09/01/2025;14/01/2025;Recife;Boa Vista;Água;Vazamento na rede;Concluída;Camila Nogueira;367.87;4.0;Sim
+OS-202500061;11/01/2025;15/01/2025;Recife;Boa Viagem;Esgoto;Vazamento de esgoto;Concluída;Marcia Souza;243.11;;Não
+OS-202500048;13/01/2025;21/01/2025;Cabo de Santo Agostinho;Charneca;Esgoto;Vazamento de esgoto;Concluída;Eduardo Ramos;485.64;;Não
+OS-202500269;14/01/2025;17/01/2025;Igarassu;Centro;Esgoto;Ligação irregular de esgoto;Cancelada;Pedro Henrique;0.0;;Não
+OS-202500214;20/01/2025;;Olinda;Rio Doce;Água;Ligação clandestina;Em Andamento;João Batista;187.53;;Não
+OS-202500199;20/01/2025;26/01/2025;Igarassu;Engenho Maranguape;Água;Vazamento na rede;Concluída;Patrícia Gomes;501.98;1.0;Não
+OS-202500147;22/01/2025;04/02/2025;Igarassu;Engenho Maranguape;Água;Qualidade da água;Concluída;Juliana Costa;385.83;4.0;Não
+OS-202500034;23/01/2025;05/02/2025;Recife;Boa Viagem;Esgoto;Mau cheiro;Concluída;Juliana Costa;245.41;4.0;Não
+OS-202500107;26/01/2025;;Cabo de Santo Agostinho;Charneca;Água;Ligação clandestina;Em Andamento;Pedro Henrique;472.59;;Não
+OS-202500122;27/01/2025;03/02/2025;Igarassu;Engenho Maranguape;Água;Baixa pressão;Concluída;Ana Beatriz;363.04;;Não
+OS-202500161;28/01/2025;03/02/2025;Petrolina;Vila Mocó;Esgoto;Transbordamento de poço de visita;Concluída;Carlos Andrade;297.89;;Não
+OS-202500079;31/01/2025;12/02/2025;Igarassu;Engenho Maranguape;Água;Qualidade da água;Concluída;Pedro Henrique;149.62;4.0;Não
+OS-202500292;31/01/2025;05/02/2025;Olinda;Rio Doce;Esgoto;Transbordamento de poço de visita;Cancelada;Marcia Souza;0.0;;Não
+OS-202500249;31/01/2025;11/02/2025;Recife;Casa Amarela;Água;Baixa pressão;Concluída;Carlos Andrade;566.95;2.0;Não
+OS-202500205;01/02/2025;10/02/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Colapso de rede coletora;Concluída;Juliana Costa;283.67;3.0;Não
+OS-202500224;01/02/2025;;Caruaru;Centro;Esgoto;Entupimento de rede;Em Andamento;Marcos Vinícius;631.44;;Não
+OS-202500181;03/02/2025;08/02/2025;Olinda;Peixinhos;Esgoto;Colapso de rede coletora;Concluída;Camila Nogueira;625.67;5.0;Não
+OS-202500166;04/02/2025;08/02/2025;Jaboatão dos Guararapes;Piedade;Água;Baixa pressão;Cancelada;Marcos Vinícius;0.0;;Não
+OS-202500007;06/02/2025;09/02/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Colapso de rede coletora;Concluída;Roberto Silva;447.07;4.0;Não
+OS-202500301;06/02/2025;08/02/2025;Olinda;Amparo;Esgoto;Transbordamento de poço de visita;Concluída;Ana Beatriz;545.38;;Sim
+OS-202500197;07/02/2025;15/02/2025;Vitória de Santo Antão;Centro;Água;Baixa pressão;Concluída;Patrícia Gomes;482.2;4.0;Não
+OS-202500227;07/02/2025;13/02/2025;Cabo de Santo Agostinho;Charneca;Esgoto;Ligação irregular de esgoto;Concluída;Fernanda Lima;530.19;1.0;Não
+OS-202500080;08/02/2025;15/02/2025;Olinda;Rio Doce;Água;Qualidade da água;Concluída;Marcia Souza;325.25;2.0;Não
+OS-202500258;08/02/2025;21/02/2025;Caruaru;Centro;Água;Falta d'água;Concluída;Ana Beatriz;406.93;3.0;Não
+OS-202500035;08/02/2025;13/02/2025;Vitória de Santo Antão;Duas Serras;Água;Vazamento na rede;Cancelada;Ana Beatriz;0.0;;Não
+OS-202500053;09/02/2025;13/02/2025;Petrolina;Areia Branca;Água;Rompimento de adutora;Concluída;Fernanda Lima;235.86;3.0;Não
+OS-202500163;10/02/2025;14/02/2025;Jaboatão dos Guararapes;Prazeres;Água;Vazamento na rede;Concluída;Patrícia Gomes;517.48;1.0;Não
+OS-202500099;11/02/2025;;Caruaru;Kennedy;Esgoto;Colapso de rede coletora;Em Andamento;Roberto Silva;606.17;;Não
+OS-202500310;12/02/2025;21/02/2025;Vitória de Santo Antão;Duas Serras;Água;Rompimento de adutora;Concluída;Fernanda Lima;408.02;4.0;Sim
+OS-202500275;13/02/2025;25/02/2025;Recife;Ibura;Água;Rompimento de adutora;Concluída;Marcia Souza;170.84;4.0;Não
+OS-202500289;14/02/2025;16/02/2025;Petrolina;Vila Mocó;Água;Vazamento no cavalete;Concluída;Camila Nogueira;487.82;4.0;Não
+OS-202500261;16/02/2025;21/02/2025;Jaboatão dos Guararapes;Prazeres;Água;Vazamento na rede;Concluída;Fernanda Lima;322.37;4.0;Sim
+OS-202500148;22/02/2025;;Vitória de Santo Antão;Centro;Esgoto;Transbordamento de poço de visita;Em Andamento;Fernanda Lima;598.69;;Não
+OS-202500288;22/02/2025;;Petrolina;Areia Branca;Água;Rompimento de adutora;Em Andamento;Carlos Andrade;426.84;;Não
+OS-202500130;23/02/2025;27/02/2025;Recife;Várzea;Esgoto;Mau cheiro;Concluída;Fernanda Lima;257.37;2.0;Não
+OS-202500168;23/02/2025;;Caruaru;Centro;Esgoto;Colapso de rede coletora;Em Andamento;Carlos Andrade;547.59;;Não
+OS-202500273;24/02/2025;01/03/2025;Garanhuns;Boa Vista;Esgoto;Transbordamento de poço de visita;Concluída;Camila Nogueira;291.0;1.0;Não
+OS-202500277;25/02/2025;28/02/2025;Olinda;Bairro Novo;Esgoto;Colapso de rede coletora;Concluída;Marcos Vinícius;644.96;4.0;Não
+OS-202500039;25/02/2025;26/02/2025;Paulista;Janga;Água;Ligação clandestina;Concluída;Juliana Costa;529.3;4.0;Não
+OS-202500022;25/02/2025;01/03/2025;Olinda;Bairro Novo;Água;Baixa pressão;Concluída;Pedro Henrique;368.14;5.0;Não
+OS-202500011;26/02/2025;01/03/2025;Vitória de Santo Antão;Duas Serras;Água;Vazamento na rede;Concluída;Roberto Silva;496.04;3.0;Não
+OS-202500015;27/02/2025;01/03/2025;Recife;Boa Vista;Água;Vazamento na rede;Cancelada;Patrícia Gomes;0.0;;Não
+OS-202500142;28/02/2025;04/03/2025;Caruaru;Centro;Água;Ligação clandestina;Concluída;Eduardo Ramos;552.96;3.0;Não
+OS-202500140;28/02/2025;06/03/2025;Garanhuns;Santo Antônio;Esgoto;Mau cheiro;Concluída;Ana Beatriz;265.94;2.0;Não
+OS-202500312;01/03/2025;11/03/2025;Paulista;Maranguape I;Água;Rompimento de adutora;Concluída;Camila Nogueira;127.51;5.0;Sim
+OS-202500115;01/03/2025;16/03/2025;Recife;Boa Viagem;Água;Rompimento de adutora;Concluída;Eduardo Ramos;368.77;3.0;Não
+OS-202500241;02/03/2025;;Cabo de Santo Agostinho;Charneca;Água;Falta d'água;Em Andamento;Camila Nogueira;477.17;;Não
+OS-202500044;05/03/2025;10/03/2025;Caruaru;Kennedy;Água;Vazamento no cavalete;Concluída;Camila Nogueira;353.56;3.0;Não
+OS-202500304;05/03/2025;12/03/2025;Paulista;Maranguape I;Esgoto;Vazamento de esgoto;Concluída;João Batista;355.77;3.0;Não
+OS-202500138;08/03/2025;20/03/2025;Recife;Ibura;Esgoto;Vazamento de esgoto;Concluída;Ana Beatriz;295.06;1.0;Não
+OS-202500183;08/03/2025;10/03/2025;Vitória de Santo Antão;Duas Serras;Água;Qualidade da água;Concluída;Camila Nogueira;132.87;3.0;Não
+OS-202500300;09/03/2025;18/03/2025;Olinda;Bairro Novo;Água;Vazamento na rede;Concluída;Ana Beatriz;439.99;;Sim
+OS-202500282;10/03/2025;14/03/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Colapso de rede coletora;Concluída;João Batista;332.69;5.0;Não
+OS-202500302;10/03/2025;21/03/2025;Cabo de Santo Agostinho;Charneca;Água;Vazamento no cavalete;Concluída;Patrícia Gomes;171.43;1.0;Não
+OS-202500228;11/03/2025;;Petrolina;Centro;Água;Falta d'água;Em Andamento;Roberto Silva;589.17;;Não
+OS-202500093;11/03/2025;;Garanhuns;Heliópolis;Esgoto;Ligação irregular de esgoto;Em Andamento;Roberto Silva;318.12;;Não
+OS-202500234;13/03/2025;18/03/2025;Vitória de Santo Antão;Centro;Esgoto;Entupimento de rede;Concluída;Eduardo Ramos;297.08;3.0;Não
+OS-202500257;13/03/2025;;Vitória de Santo Antão;Duas Serras;Água;Ligação clandestina;Em Andamento;Camila Nogueira;444.66;;Sim
+OS-202500264;13/03/2025;18/03/2025;Igarassu;Centro;Esgoto;Vazamento de esgoto;Concluída;Pedro Henrique;426.56;;Não
+OS-202500082;14/03/2025;17/03/2025;Paulista;Pau Amarelo;Água;Baixa pressão;Concluída;Juliana Costa;496.31;4.0;Não
+OS-202500128;20/03/2025;28/03/2025;Garanhuns;Boa Vista;Esgoto;Mau cheiro;Concluída;Fernanda Lima;213.57;;Sim
+OS-202500156;20/03/2025;03/04/2025;Caruaru;Kennedy;Água;Rompimento de adutora;Concluída;Carlos Andrade;446.42;5.0;Não
+OS-202500054;20/03/2025;22/03/2025;Jaboatão dos Guararapes;Candeias;Água;Ligação clandestina;Concluída;Roberto Silva;307.43;3.0;Não
+OS-202500116;21/03/2025;;Vitória de Santo Antão;Duas Serras;Esgoto;Colapso de rede coletora;Em Andamento;Patrícia Gomes;507.46;;Não
+OS-202500134;22/03/2025;03/04/2025;Paulista;Janga;Água;Baixa pressão;Concluída;João Batista;262.19;;Não
+OS-202500003;23/03/2025;29/03/2025;Igarassu;Engenho Maranguape;Esgoto;Entupimento de rede;Concluída;Ana Beatriz;318.94;4.0;Não
+OS-202500160;24/03/2025;08/04/2025;Olinda;Bairro Novo;Água;Vazamento no cavalete;Concluída;Marcia Souza;356.68;3.0;Sim
+OS-202500299;26/03/2025;06/04/2025;Olinda;Peixinhos;Esgoto;Colapso de rede coletora;Concluída;Fernanda Lima;332.75;4.0;Não
+OS-202500024;27/03/2025;04/04/2025;Vitória de Santo Antão;Centro;Esgoto;Vazamento de esgoto;Concluída;João Batista;286.87;3.0;Não
+OS-202500062;27/03/2025;08/04/2025;Petrolina;Areia Branca;Água;Baixa pressão;Concluída;Fernanda Lima;459.18;5.0;Não
+OS-202500047;28/03/2025;02/04/2025;Paulista;Pau Amarelo;Água;Vazamento no cavalete;Concluída;Marcia Souza;357.73;3.0;Sim
+OS-202500085;31/03/2025;11/04/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Vazamento no cavalete;Concluída;Patrícia Gomes;321.11;4.0;Não
+OS-202500169;31/03/2025;;Caruaru;Kennedy;Água;Ligação clandestina;Em Andamento;Juliana Costa;442.34;;Não
+OS-202500247;05/04/2025;;Jaboatão dos Guararapes;Candeias;Esgoto;Transbordamento de poço de visita;Em Andamento;Carlos Andrade;451.07;;Não
+OS-202500076;05/04/2025;07/04/2025;Cabo de Santo Agostinho;Gaibu;Água;Baixa pressão;Cancelada;Fernanda Lima;0.0;;Não
+OS-202500237;05/04/2025;;Garanhuns;Boa Vista;Água;Rompimento de adutora;Em Andamento;Pedro Henrique;336.76;;Não
+OS-202500280;06/04/2025;10/04/2025;Olinda;Bairro Novo;Esgoto;Ligação irregular de esgoto;Concluída;Juliana Costa;408.78;4.0;Não
+OS-202500284;06/04/2025;14/04/2025;Jaboatão dos Guararapes;Candeias;Água;Falta d'água;Concluída;Juliana Costa;409.7;3.0;Não
+OS-202500306;07/04/2025;;Cabo de Santo Agostinho;Charneca;Água;Qualidade da água;Em Andamento;Marcia Souza;247.77;;Sim
+OS-202500204;08/04/2025;14/04/2025;Recife;Boa Vista;Esgoto;Entupimento de rede;Concluída;Roberto Silva;389.39;3.0;Não
+OS-202500118;08/04/2025;11/04/2025;Vitória de Santo Antão;Duas Serras;Água;Baixa pressão;Cancelada;Eduardo Ramos;0.0;;Não
+OS-202500143;12/04/2025;15/04/2025;Jaboatão dos Guararapes;Candeias;Água;Baixa pressão;Concluída;Eduardo Ramos;480.11;;Não
+OS-202500279;12/04/2025;19/04/2025;Garanhuns;Boa Vista;Água;Qualidade da água;Concluída;Camila Nogueira;294.42;4.0;Não
+OS-202500180;13/04/2025;27/04/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Transbordamento de poço de visita;Concluída;Juliana Costa;217.03;5.0;Não
+OS-202500182;13/04/2025;;Jaboatão dos Guararapes;Cavaleiro;Água;Vazamento na rede;Em Andamento;Ana Beatriz;218.37;;Não
+OS-202500033;18/04/2025;22/04/2025;Olinda;Rio Doce;Água;Qualidade da água;Concluída;Pedro Henrique;443.75;4.0;Não
+OS-202500137;19/04/2025;;Igarassu;Centro;Água;Baixa pressão;Em Andamento;Fernanda Lima;482.08;;Não
+OS-202500154;20/04/2025;03/05/2025;Caruaru;Centro;Água;Falta d'água;Concluída;João Batista;343.14;4.0;Não
+OS-202500309;21/04/2025;22/04/2025;Recife;Boa Vista;Água;Baixa pressão;Concluída;Eduardo Ramos;574.34;3.0;Não
+OS-202500117;22/04/2025;26/04/2025;Garanhuns;Boa Vista;Água;Baixa pressão;Concluída;Ana Beatriz;527.73;;Não
+OS-202500019;23/04/2025;05/05/2025;Recife;Boa Vista;Água;Qualidade da água;Concluída;Carlos Andrade;415.55;4.0;Sim
+OS-202500286;23/04/2025;28/04/2025;Petrolina;Centro;Água;Vazamento na rede;Concluída;Juliana Costa;212.42;4.0;Não
+OS-202500244;24/04/2025;;Caruaru;Indianópolis;Água;Vazamento no cavalete;Em Andamento;Patrícia Gomes;108.11;;Não
+OS-202500001;25/04/2025;27/04/2025;Olinda;Bairro Novo;Esgoto;Vazamento de esgoto;Concluída;Roberto Silva;518.35;1.0;Sim
+OS-202500040;25/04/2025;29/04/2025;Caruaru;Indianópolis;Esgoto;Vazamento de esgoto;Concluída;Pedro Henrique;379.23;4.0;Não
+OS-202500078;26/04/2025;;Olinda;Amparo;Esgoto;Ligação irregular de esgoto;Em Andamento;Pedro Henrique;370.19;;Não
+OS-202500091;26/04/2025;26/04/2025;Vitória de Santo Antão;Centro;Água;Vazamento na rede;Cancelada;João Batista;0.0;;Sim
+OS-202500084;28/04/2025;02/05/2025;Caruaru;Kennedy;Água;Vazamento na rede;Cancelada;Eduardo Ramos;0.0;;Sim
+OS-202500231;28/04/2025;04/05/2025;Vitória de Santo Antão;Duas Serras;Água;Vazamento no cavalete;Concluída;Camila Nogueira;177.56;4.0;Não
+OS-202500278;29/04/2025;;Jaboatão dos Guararapes;Cavaleiro;Água;Rompimento de adutora;Em Andamento;Eduardo Ramos;414.88;;Não
+OS-202500120;30/04/2025;03/05/2025;Paulista;Pau Amarelo;Água;Vazamento no cavalete;Concluída;João Batista;494.32;;Não
+OS-202500164;02/05/2025;03/05/2025;Vitória de Santo Antão;Duas Serras;Água;Baixa pressão;Concluída;Juliana Costa;219.22;2.0;Sim
+OS-202500165;04/05/2025;09/05/2025;Igarassu;Centro;Esgoto;Ligação irregular de esgoto;Concluída;Roberto Silva;394.62;3.0;Não
+OS-202500119;05/05/2025;09/05/2025;Igarassu;Centro;Água;Baixa pressão;Cancelada;Marcos Vinícius;0.0;;Não
+OS-202500031;06/05/2025;09/05/2025;Cabo de Santo Agostinho;Charneca;Esgoto;Entupimento de rede;Concluída;Patrícia Gomes;399.09;1.0;Não
+OS-202500260;07/05/2025;09/05/2025;Garanhuns;Heliópolis;Esgoto;Mau cheiro;Concluída;Eduardo Ramos;313.99;3.0;Não
+OS-202500028;07/05/2025;08/05/2025;Paulista;Janga;Água;Qualidade da água;Concluída;Patrícia Gomes;409.69;3.0;Não
+OS-202500223;07/05/2025;17/05/2025;Petrolina;Areia Branca;Esgoto;Vazamento de esgoto;Concluída;Marcos Vinícius;616.57;;Não
+OS-202500012;09/05/2025;09/05/2025;Garanhuns;Santo Antônio;Esgoto;Ligação irregular de esgoto;Cancelada;Marcos Vinícius;0.0;;Sim
+OS-202500210;12/05/2025;;Olinda;Peixinhos;Esgoto;Colapso de rede coletora;Em Andamento;Pedro Henrique;286.99;;Não
+OS-202500179;15/05/2025;;Vitória de Santo Antão;Duas Serras;Esgoto;Entupimento de rede;Em Andamento;Patrícia Gomes;532.02;;Não
+OS-202500092;20/05/2025;28/05/2025;Petrolina;Areia Branca;Água;Ligação clandestina;Concluída;João Batista;590.12;4.0;Não
+OS-202500187;21/05/2025;26/05/2025;Olinda;Peixinhos;Água;Qualidade da água;Concluída;João Batista;407.21;;Não
+OS-202500125;21/05/2025;31/05/2025;Caruaru;Kennedy;Água;Falta d'água;Concluída;Patrícia Gomes;374.18;3.0;Não
+OS-202500207;23/05/2025;27/05/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Falta d'água;Concluída;Camila Nogueira;570.74;4.0;Não
+OS-202500131;23/05/2025;05/06/2025;Caruaru;Kennedy;Água;Vazamento no cavalete;Concluída;Patrícia Gomes;314.56;1.0;Não
+OS-202500094;25/05/2025;;Caruaru;Kennedy;Água;Vazamento na rede;Em Andamento;Eduardo Ramos;518.74;;Não
+OS-202500296;26/05/2025;05/06/2025;Paulista;Janga;Água;Vazamento no cavalete;Concluída;Eduardo Ramos;165.3;2.0;Não
+OS-202500215;29/05/2025;;Recife;Ibura;Esgoto;Vazamento de esgoto;Em Andamento;Fernanda Lima;184.63;;Não
+OS-202500074;01/06/2025;04/06/2025;Igarassu;Engenho Maranguape;Esgoto;Vazamento de esgoto;Concluída;Carlos Andrade;331.13;1.0;Sim
+OS-202500106;01/06/2025;03/06/2025;Paulista;Janga;Água;Qualidade da água;Cancelada;Roberto Silva;0.0;;Não
+OS-202500032;03/06/2025;03/06/2025;Vitória de Santo Antão;Centro;Esgoto;Ligação irregular de esgoto;Cancelada;Fernanda Lima;0.0;;Sim
+OS-202500298;04/06/2025;19/06/2025;Paulista;Pau Amarelo;Esgoto;Colapso de rede coletora;Concluída;Pedro Henrique;618.3;;Não
+OS-202500064;04/06/2025;;Olinda;Rio Doce;Água;Vazamento no cavalete;Em Andamento;Patrícia Gomes;400.21;;Sim
+OS-202500046;05/06/2025;12/06/2025;Cabo de Santo Agostinho;Gaibu;Água;Vazamento na rede;Concluída;Juliana Costa;492.88;3.0;Não
+OS-202500036;07/06/2025;22/06/2025;Igarassu;Centro;Água;Vazamento na rede;Concluída;Marcia Souza;498.06;;Não
+OS-202500191;10/06/2025;;Petrolina;Centro;Água;Falta d'água;Em Andamento;Ana Beatriz;259.66;;Não
+OS-202500042;10/06/2025;19/06/2025;Recife;Boa Viagem;Esgoto;Mau cheiro;Concluída;Camila Nogueira;237.82;4.0;Não
+OS-202500178;10/06/2025;14/06/2025;Igarassu;Centro;Água;Rompimento de adutora;Concluída;Juliana Costa;580.26;;Não
+OS-202500009;11/06/2025;19/06/2025;Garanhuns;Boa Vista;Água;Qualidade da água;Concluída;João Batista;297.82;2.0;Sim
+OS-202500318;13/06/2025;15/06/2025;Caruaru;Centro;Água;Ligação clandestina;Concluída;Carlos Andrade;385.77;;Não
+OS-202500200;13/06/2025;23/06/2025;Vitória de Santo Antão;Centro;Água;Qualidade da água;Concluída;Marcos Vinícius;469.66;4.0;Não
+OS-202500186;15/06/2025;16/06/2025;Olinda;Rio Doce;Água;Falta d'água;Cancelada;Pedro Henrique;0.0;;Não
+OS-202500219;15/06/2025;15/06/2025;Olinda;Rio Doce;Esgoto;Transbordamento de poço de visita;Cancelada;Pedro Henrique;0.0;;Não
+OS-202500245;18/06/2025;28/06/2025;Igarassu;Engenho Maranguape;Água;Falta d'água;Concluída;Eduardo Ramos;516.68;2.0;Não
+OS-202500072;19/06/2025;27/06/2025;Caruaru;Indianópolis;Esgoto;Ligação irregular de esgoto;Concluída;Camila Nogueira;315.46;4.0;Não
+OS-202500314;21/06/2025;;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Entupimento de rede;Em Andamento;Camila Nogueira;315.99;;Sim
+OS-202500162;21/06/2025;;Caruaru;Centro;Esgoto;Colapso de rede coletora;Em Andamento;Juliana Costa;248.8;;Não
+OS-202500127;23/06/2025;;Garanhuns;Boa Vista;Esgoto;Transbordamento de poço de visita;Em Andamento;Ana Beatriz;379.37;;Não
+OS-202500095;26/06/2025;09/07/2025;Petrolina;Centro;Água;Rompimento de adutora;Concluída;Marcia Souza;371.72;2.0;Não
+OS-202500004;26/06/2025;09/07/2025;Olinda;Bairro Novo;Água;Baixa pressão;Concluída;Roberto Silva;121.73;2.0;Não
+OS-202500236;26/06/2025;01/07/2025;Jaboatão dos Guararapes;Prazeres;Água;Vazamento na rede;Cancelada;Camila Nogueira;0.0;;Não
+OS-202500209;26/06/2025;27/06/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Transbordamento de poço de visita;Cancelada;Camila Nogueira;0.0;;Não
+OS-202500102;03/07/2025;06/07/2025;Recife;Várzea;Esgoto;Mau cheiro;Concluída;João Batista;302.1;3.0;Não
+OS-202500315;04/07/2025;18/07/2025;Igarassu;Centro;Água;Qualidade da água;Concluída;Fernanda Lima;383.44;3.0;Não
+OS-202500265;04/07/2025;08/07/2025;Garanhuns;Boa Vista;Água;Vazamento na rede;Concluída;Marcia Souza;460.45;2.0;Não
+OS-202500005;05/07/2025;17/07/2025;Olinda;Peixinhos;Esgoto;Ligação irregular de esgoto;Concluída;Fernanda Lima;214.78;4.0;Não
+OS-202500089;05/07/2025;13/07/2025;Petrolina;Vila Mocó;Água;Qualidade da água;Concluída;Marcos Vinícius;412.7;;Não
+OS-202500196;07/07/2025;;Olinda;Amparo;Água;Baixa pressão;Em Andamento;Patrícia Gomes;282.97;;Não
+OS-202500110;07/07/2025;22/07/2025;Jaboatão dos Guararapes;Candeias;Água;Qualidade da água;Concluída;Juliana Costa;236.26;5.0;Não
+OS-202500146;08/07/2025;;Cabo de Santo Agostinho;Gaibu;Água;Vazamento na rede;Em Andamento;Fernanda Lima;138.37;;Não
+OS-202500173;08/07/2025;12/07/2025;Caruaru;Centro;Água;Rompimento de adutora;Cancelada;Roberto Silva;0.0;;Sim
+OS-202500158;08/07/2025;18/07/2025;Cabo de Santo Agostinho;Gaibu;Esgoto;Vazamento de esgoto;Concluída;Roberto Silva;672.22;2.0;Não
+OS-202500239;09/07/2025;21/07/2025;Paulista;Janga;Esgoto;Transbordamento de poço de visita;Concluída;Eduardo Ramos;594.7;;Não
+OS-202500065;09/07/2025;20/07/2025;Recife;Várzea;Água;Ligação clandestina;Concluída;Fernanda Lima;270.62;3.0;Não
+OS-202500113;10/07/2025;14/07/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Ligação clandestina;Concluída;Patrícia Gomes;335.74;1.0;Não
+OS-202500018;11/07/2025;20/07/2025;Cabo de Santo Agostinho;Gaibu;Esgoto;Colapso de rede coletora;Concluída;Ana Beatriz;405.74;4.0;Não
+OS-202500229;12/07/2025;23/07/2025;Caruaru;Indianópolis;Água;Rompimento de adutora;Concluída;Ana Beatriz;537.28;5.0;Não
+OS-202500268;12/07/2025;25/07/2025;Petrolina;Areia Branca;Esgoto;Mau cheiro;Concluída;Marcia Souza;376.47;;Não
+OS-202500068;14/07/2025;22/07/2025;Paulista;Janga;Água;Ligação clandestina;Concluída;Ana Beatriz;525.48;5.0;Não
+OS-202500103;15/07/2025;19/07/2025;Jaboatão dos Guararapes;Candeias;Água;Vazamento no cavalete;Concluída;Eduardo Ramos;348.83;5.0;Não
+OS-202500263;18/07/2025;;Caruaru;Indianópolis;Água;Rompimento de adutora;Em Andamento;Marcia Souza;462.42;;Não
+OS-202500056;19/07/2025;;Petrolina;Centro;Esgoto;Mau cheiro;Em Andamento;Camila Nogueira;656.72;;Não
+OS-202500281;20/07/2025;26/07/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Ligação irregular de esgoto;Concluída;Eduardo Ramos;355.99;2.0;Não
+OS-202500293;21/07/2025;31/07/2025;Jaboatão dos Guararapes;Cavaleiro;Esgoto;Colapso de rede coletora;Concluída;Fernanda Lima;496.2;3.0;Não
+OS-202500198;21/07/2025;27/07/2025;Igarassu;Centro;Água;Vazamento na rede;Concluída;Marcia Souza;378.92;3.0;Não
+OS-202500266;22/07/2025;01/08/2025;Petrolina;Centro;Água;Vazamento na rede;Concluída;Roberto Silva;289.94;3.0;Não
+OS-202500112;22/07/2025;31/07/2025;Garanhuns;Santo Antônio;Água;Vazamento no cavalete;Concluída;Eduardo Ramos;161.79;3.0;Não
+OS-202500256;23/07/2025;25/07/2025;Recife;Casa Amarela;Esgoto;Colapso de rede coletora;Cancelada;Roberto Silva;0.0;;Não
+OS-202500319;25/07/2025;02/08/2025;Jaboatão dos Guararapes;Candeias;Esgoto;Entupimento de rede;Concluída;Marcos Vinícius;613.02;4.0;Não
+OS-202500087;25/07/2025;;Garanhuns;Santo Antônio;Água;Ligação clandestina;Em Andamento;Ana Beatriz;375.05;;Não
+OS-202500088;26/07/2025;;Cabo de Santo Agostinho;Gaibu;Água;Vazamento no cavalete;Em Andamento;Marcos Vinícius;512.46;;Sim
+OS-202500190;27/07/2025;29/07/2025;Petrolina;Centro;Esgoto;Colapso de rede coletora;Concluída;Juliana Costa;524.31;5.0;Não
+OS-202500071;27/07/2025;01/08/2025;Petrolina;Centro;Água;Falta d'água;Concluída;Marcos Vinícius;431.98;3.0;Não
+OS-202500218;27/07/2025;;Paulista;Maranguape I;Esgoto;Colapso de rede coletora;Em Andamento;Eduardo Ramos;437.64;;Sim
+OS-202500098;29/07/2025;;Olinda;Amparo;Água;Falta d'água;Em Andamento;Pedro Henrique;584.98;;Sim
+OS-202500096;30/07/2025;11/08/2025;Paulista;Pau Amarelo;Água;Vazamento no cavalete;Concluída;Eduardo Ramos;336.49;3.0;Não
+OS-202500038;31/07/2025;12/08/2025;Paulista;Maranguape I;Esgoto;Vazamento de esgoto;Concluída;Camila Nogueira;642.24;3.0;Não
+OS-202500238;31/07/2025;04/08/2025;Jaboatão dos Guararapes;Prazeres;Esgoto;Ligação irregular de esgoto;Cancelada;Pedro Henrique;0.0;;Não
+OS-202500226;01/08/2025;02/08/2025;Petrolina;Centro;Água;Qualidade da água;Concluída;Roberto Silva;379.4;4.0;Não
+OS-202500189;02/08/2025;03/08/2025;Igarassu;Engenho Maranguape;Esgoto;Ligação irregular de esgoto;Concluída;Pedro Henrique;429.02;1.0;Não
+OS-202500308;04/08/2025;15/08/2025;Jaboatão dos Guararapes;Prazeres;Esgoto;Ligação irregular de esgoto;Concluída;Fernanda Lima;266.39;2.0;Não
+OS-202500017;05/08/2025;09/08/2025;Jaboatão dos Guararapes;Cavaleiro;Água;Qualidade da água;Cancelada;Camila Nogueira;0.0;;Não
+OS-202500124;07/08/2025;15/08/2025;Recife;Boa Viagem;Esgoto;Transbordamento de poço de visita;Concluída;Fernanda Lima;536.2;2.0;Sim
+OS-202500126;09/08/2025;21/08/2025;Vitória de Santo Antão;Duas Serras;Água;Qualidade da água;Concluída;Marcia Souza;157.21;1.0;Não
+OS-202500021;09/08/2025;16/08/2025;Garanhuns;Heliópolis;Água;Ligação clandestina;Concluída;Eduardo Ramos;333.51;;Não
+OS-202500013;11/08/2025;12/08/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Baixa pressão;Concluída;João Batista;576.91;4.0;Não
+OS-202500172;12/08/2025;;Caruaru;Indianópolis;Água;Baixa pressão;Em Andamento;Roberto Silva;471.65;;Não
+OS-202500139;12/08/2025;27/08/2025;Olinda;Amparo;Esgoto;Entupimento de rede;Concluída;Patrícia Gomes;218.93;3.0;Não
+OS-202500057;12/08/2025;19/08/2025;Vitória de Santo Antão;Centro;Água;Baixa pressão;Concluída;Juliana Costa;268.06;3.0;Não
+OS-202500141;12/08/2025;21/08/2025;Olinda;Amparo;Esgoto;Vazamento de esgoto;Concluída;Marcia Souza;219.32;4.0;Não
+OS-202500149;13/08/2025;17/08/2025;Vitória de Santo Antão;Centro;Água;Ligação clandestina;Cancelada;Ana Beatriz;0.0;;Não
+OS-202500276;13/08/2025;;Vitória de Santo Antão;Duas Serras;Água;Vazamento na rede;Em Andamento;Carlos Andrade;326.22;;Sim
+OS-202500135;15/08/2025;23/08/2025;Jaboatão dos Guararapes;Piedade;Esgoto;Mau cheiro;Concluída;Marcos Vinícius;483.54;3.0;Não
+OS-202500145;15/08/2025;28/08/2025;Caruaru;Centro;Água;Rompimento de adutora;Concluída;Fernanda Lima;237.34;;Não
+OS-202500225;15/08/2025;19/08/2025;Jaboatão dos Guararapes;Candeias;Água;Qualidade da água;Concluída;Marcos Vinícius;458.46;2.0;Sim
+OS-202500023;15/08/2025;;Petrolina;Centro;Esgoto;Entupimento de rede;Em Andamento;Eduardo Ramos;607.98;;Sim
+OS-202500157;16/08/2025;29/08/2025;Garanhuns;Boa Vista;Esgoto;Vazamento de esgoto;Concluída;Marcia Souza;554.27;2.0;Não
+OS-202500175;17/08/2025;31/08/2025;Garanhuns;Heliópolis;Esgoto;Mau cheiro;Concluída;Carlos Andrade;635.8;3.0;Não
+OS-202500144;18/08/2025;02/09/2025;Petrolina;Vila Mocó;Esgoto;Ligação irregular de esgoto;Concluída;Eduardo Ramos;462.25;3.0;Não
+OS-202500052;19/08/2025;23/08/2025;Petrolina;Centro;Esgoto;Transbordamento de poço de visita;Concluída;Marcos Vinícius;599.93;4.0;Não
+OS-202500025;21/08/2025;02/09/2025;Garanhuns;Heliópolis;Esgoto;Mau cheiro;Concluída;Juliana Costa;658.66;1.0;Não
+OS-202500081;21/08/2025;25/08/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Vazamento no cavalete;Concluída;Marcos Vinícius;561.96;4.0;Não
+OS-202500059;21/08/2025;03/09/2025;Recife;Várzea;Água;Falta d'água;Concluída;Roberto Silva;539.82;4.0;Não
+OS-202500170;23/08/2025;27/08/2025;Jaboatão dos Guararapes;Candeias;Água;Vazamento no cavalete;Concluída;Ana Beatriz;121.9;4.0;Não
+OS-202500252;24/08/2025;05/09/2025;Garanhuns;Heliópolis;Água;Rompimento de adutora;Concluída;Eduardo Ramos;212.93;;Não
+OS-202500206;24/08/2025;;Vitória de Santo Antão;Duas Serras;Água;Falta d'água;Em Andamento;Camila Nogueira;271.16;;Não
+OS-202500297;24/08/2025;08/09/2025;Recife;Boa Viagem;Água;Vazamento no cavalete;Concluída;Roberto Silva;528.83;2.0;Não
+OS-202500274;26/08/2025;;Igarassu;Centro;Água;Rompimento de adutora;Em Andamento;Ana Beatriz;394.29;;Não
+OS-202500114;26/08/2025;;Paulista;Pau Amarelo;Água;Vazamento no cavalete;Em Andamento;João Batista;251.1;;Não
+OS-202500243;27/08/2025;08/09/2025;Cabo de Santo Agostinho;Gaibu;Água;Rompimento de adutora;Concluída;Ana Beatriz;334.75;3.0;Não
+OS-202500104;27/08/2025;;Cabo de Santo Agostinho;Gaibu;Água;Vazamento na rede;Em Andamento;Juliana Costa;438.81;;Não
+OS-202500111;28/08/2025;29/08/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Entupimento de rede;Cancelada;Eduardo Ramos;0.0;;Não
+OS-202500086;29/08/2025;04/09/2025;Garanhuns;Santo Antônio;Esgoto;Entupimento de rede;Concluída;Ana Beatriz;340.53;;Não
+OS-202500212;30/08/2025;12/09/2025;Recife;Boa Viagem;Água;Ligação clandestina;Concluída;João Batista;168.73;1.0;Não
+OS-202500201;01/09/2025;;Vitória de Santo Antão;Duas Serras;Esgoto;Mau cheiro;Em Andamento;Roberto Silva;364.18;;Não
+OS-202500222;02/09/2025;14/09/2025;Caruaru;Kennedy;Água;Falta d'água;Concluída;Marcos Vinícius;594.42;3.0;Não
+OS-202500213;02/09/2025;15/09/2025;Garanhuns;Santo Antônio;Esgoto;Transbordamento de poço de visita;Concluída;Carlos Andrade;661.96;3.0;Não
+OS-202500208;03/09/2025;18/09/2025;Paulista;Pau Amarelo;Esgoto;Mau cheiro;Concluída;Patrícia Gomes;647.24;4.0;Não
+OS-202500090;06/09/2025;17/09/2025;Jaboatão dos Guararapes;Cavaleiro;Água;Ligação clandestina;Concluída;Pedro Henrique;404.44;4.0;Não
+OS-202500259;09/09/2025;18/09/2025;Recife;Várzea;Esgoto;Transbordamento de poço de visita;Concluída;Patrícia Gomes;650.57;3.0;Não
+OS-202500049;11/09/2025;14/09/2025;Igarassu;Centro;Esgoto;Transbordamento de poço de visita;Concluída;Fernanda Lima;508.03;;Não
+OS-202500083;14/09/2025;22/09/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Baixa pressão;Concluída;Camila Nogueira;140.22;;Não
+OS-202500097;15/09/2025;17/09/2025;Jaboatão dos Guararapes;Prazeres;Esgoto;Vazamento de esgoto;Cancelada;Juliana Costa;0.0;;Não
+OS-202500002;16/09/2025;25/09/2025;Recife;Boa Viagem;Água;Falta d'água;Concluída;Juliana Costa;199.42;1.0;Não
+OS-202500285;16/09/2025;23/09/2025;Jaboatão dos Guararapes;Candeias;Esgoto;Ligação irregular de esgoto;Concluída;Juliana Costa;522.35;3.0;Não
+OS-202500155;17/09/2025;;Olinda;Peixinhos;Esgoto;Entupimento de rede;Em Andamento;Carlos Andrade;597.56;;Não
+OS-202500262;20/09/2025;21/09/2025;Jaboatão dos Guararapes;Prazeres;Água;Qualidade da água;Concluída;Patrícia Gomes;144.81;1.0;Sim
+OS-202500194;21/09/2025;06/10/2025;Caruaru;Centro;Esgoto;Transbordamento de poço de visita;Concluída;Roberto Silva;334.27;;Sim
+OS-202500050;23/09/2025;02/10/2025;Garanhuns;Heliópolis;Água;Ligação clandestina;Concluída;Juliana Costa;224.6;;Não
+OS-202500313;25/09/2025;09/10/2025;Jaboatão dos Guararapes;Piedade;Água;Baixa pressão;Concluída;Camila Nogueira;460.38;5.0;Não
+OS-202500251;26/09/2025;30/09/2025;Garanhuns;Heliópolis;Água;Vazamento na rede;Concluída;Pedro Henrique;409.89;4.0;Não
+OS-202500230;28/09/2025;02/10/2025;Olinda;Rio Doce;Esgoto;Transbordamento de poço de visita;Concluída;Juliana Costa;597.41;;Não
+OS-202500254;28/09/2025;;Caruaru;Kennedy;Esgoto;Entupimento de rede;Em Andamento;Camila Nogueira;294.88;;Não
+OS-202500027;29/09/2025;08/10/2025;Igarassu;Engenho Maranguape;Água;Vazamento no cavalete;Concluída;Fernanda Lima;140.06;5.0;Sim
+OS-202500016;30/09/2025;;Olinda;Bairro Novo;Esgoto;Entupimento de rede;Em Andamento;Marcos Vinícius;244.2;;Não
+OS-202500271;01/10/2025;16/10/2025;Petrolina;Areia Branca;Água;Rompimento de adutora;Concluída;Ana Beatriz;534.82;3.0;Não
+OS-202500041;02/10/2025;03/10/2025;Caruaru;Kennedy;Água;Ligação clandestina;Concluída;Pedro Henrique;157.67;4.0;Não
+OS-202500311;02/10/2025;12/10/2025;Vitória de Santo Antão;Centro;Esgoto;Vazamento de esgoto;Concluída;Roberto Silva;497.15;;Não
+OS-202500043;03/10/2025;15/10/2025;Garanhuns;Heliópolis;Água;Vazamento no cavalete;Concluída;Fernanda Lima;468.52;4.0;Não
+OS-202500291;03/10/2025;15/10/2025;Igarassu;Engenho Maranguape;Água;Qualidade da água;Concluída;Marcos Vinícius;246.32;4.0;Não
+OS-202500060;04/10/2025;10/10/2025;Cabo de Santo Agostinho;Charneca;Água;Ligação clandestina;Concluída;Eduardo Ramos;212.11;;Não
+OS-202500100;05/10/2025;07/10/2025;Caruaru;Kennedy;Esgoto;Transbordamento de poço de visita;Concluída;Camila Nogueira;297.39;4.0;Não
+OS-202500171;06/10/2025;07/10/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Vazamento no cavalete;Concluída;Carlos Andrade;476.65;4.0;Não
+OS-202500216;06/10/2025;21/10/2025;Caruaru;Indianópolis;Água;Ligação clandestina;Concluída;Marcia Souza;569.28;1.0;Não
+OS-202500174;07/10/2025;09/10/2025;Olinda;Amparo;Esgoto;Vazamento de esgoto;Concluída;Patrícia Gomes;220.03;4.0;Não
+OS-202500253;10/10/2025;21/10/2025;Recife;Boa Viagem;Água;Rompimento de adutora;Concluída;Roberto Silva;104.73;5.0;Sim
+OS-202500242;10/10/2025;15/10/2025;Igarassu;Centro;Água;Falta d'água;Concluída;Pedro Henrique;290.33;1.0;Não
+OS-202500305;11/10/2025;23/10/2025;Paulista;Janga;Esgoto;Vazamento de esgoto;Concluída;Eduardo Ramos;483.8;;Não
+OS-202500317;11/10/2025;;Jaboatão dos Guararapes;Candeias;Esgoto;Entupimento de rede;Em Andamento;Marcia Souza;537.01;;Não
+OS-202500070;12/10/2025;;Olinda;Rio Doce;Esgoto;Transbordamento de poço de visita;Em Andamento;Juliana Costa;525.3;;Não
+OS-202500037;14/10/2025;;Paulista;Pau Amarelo;Água;Vazamento no cavalete;Em Andamento;João Batista;303.19;;Não
+OS-202500129;15/10/2025;26/10/2025;Caruaru;Centro;Água;Qualidade da água;Concluída;Roberto Silva;161.12;3.0;Não
+OS-202500192;15/10/2025;19/10/2025;Garanhuns;Heliópolis;Esgoto;Ligação irregular de esgoto;Concluída;João Batista;413.24;4.0;Não
+OS-202500320;16/10/2025;;Petrolina;Centro;Água;Baixa pressão;Em Andamento;Ana Beatriz;469.79;;Não
+OS-202500058;16/10/2025;18/10/2025;Jaboatão dos Guararapes;Piedade;Esgoto;Ligação irregular de esgoto;Concluída;João Batista;501.37;5.0;Não
+OS-202500177;18/10/2025;21/10/2025;Paulista;Pau Amarelo;Água;Rompimento de adutora;Concluída;Fernanda Lima;439.53;3.0;Não
+OS-202500287;21/10/2025;03/11/2025;Igarassu;Engenho Maranguape;Água;Vazamento na rede;Concluída;Carlos Andrade;371.55;3.0;Não
+OS-202500283;22/10/2025;25/10/2025;Vitória de Santo Antão;Duas Serras;Água;Falta d'água;Concluída;Eduardo Ramos;343.34;1.0;Não
+OS-202500184;22/10/2025;28/10/2025;Petrolina;Areia Branca;Água;Rompimento de adutora;Concluída;Marcos Vinícius;421.17;2.0;Não
+OS-202500109;24/10/2025;27/10/2025;Recife;Várzea;Esgoto;Entupimento de rede;Concluída;Roberto Silva;225.07;4.0;Não
+OS-202500026;24/10/2025;;Jaboatão dos Guararapes;Candeias;Água;Vazamento na rede;Em Andamento;Carlos Andrade;130.48;;Não
+OS-202500195;26/10/2025;27/10/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Vazamento de esgoto;Concluída;Carlos Andrade;320.68;2.0;Não
+OS-202500055;27/10/2025;27/10/2025;Recife;Casa Amarela;Esgoto;Transbordamento de poço de visita;Cancelada;Roberto Silva;0.0;;Não
+OS-202500010;27/10/2025;06/11/2025;Paulista;Pau Amarelo;Água;Baixa pressão;Concluída;João Batista;299.7;4.0;Não
+OS-202500211;28/10/2025;29/10/2025;Vitória de Santo Antão;Duas Serras;Água;Qualidade da água;Concluída;Marcia Souza;434.92;1.0;Não
+OS-202500240;28/10/2025;;Igarassu;Centro;Esgoto;Vazamento de esgoto;Em Andamento;Ana Beatriz;459.43;;Não
+OS-202500067;31/10/2025;14/11/2025;Petrolina;Vila Mocó;Água;Ligação clandestina;Concluída;Juliana Costa;222.75;;Não
+OS-202500233;03/11/2025;17/11/2025;Olinda;Bairro Novo;Esgoto;Transbordamento de poço de visita;Concluída;Marcia Souza;204.34;;Não
+OS-202500159;06/11/2025;11/11/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Vazamento de esgoto;Concluída;Marcos Vinícius;206.09;2.0;Não
+OS-202500188;06/11/2025;21/11/2025;Igarassu;Centro;Água;Qualidade da água;Concluída;Eduardo Ramos;381.81;;Sim
+OS-202500051;10/11/2025;;Vitória de Santo Antão;Duas Serras;Esgoto;Transbordamento de poço de visita;Em Andamento;Marcos Vinícius;626.01;;Não
+OS-202500123;11/11/2025;24/11/2025;Vitória de Santo Antão;Centro;Água;Falta d'água;Concluída;Eduardo Ramos;554.38;1.0;Não
+OS-202500232;11/11/2025;;Olinda;Bairro Novo;Esgoto;Transbordamento de poço de visita;Em Andamento;Marcia Souza;621.88;;Sim
+OS-202500193;12/11/2025;26/11/2025;Olinda;Bairro Novo;Água;Rompimento de adutora;Concluída;Camila Nogueira;551.16;3.0;Não
+OS-202500203;14/11/2025;;Petrolina;Centro;Água;Ligação clandestina;Em Andamento;Marcia Souza;290.1;;Não
+OS-202500303;18/11/2025;;Jaboatão dos Guararapes;Prazeres;Água;Falta d'água;Em Andamento;Juliana Costa;559.95;;Não
+OS-202500290;20/11/2025;30/11/2025;Igarassu;Engenho Maranguape;Esgoto;Ligação irregular de esgoto;Concluída;Carlos Andrade;249.62;4.0;Não
+OS-202500270;21/11/2025;26/11/2025;Olinda;Amparo;Esgoto;Vazamento de esgoto;Concluída;Fernanda Lima;509.33;3.0;Não
+OS-202500295;22/11/2025;28/11/2025;Recife;Boa Viagem;Esgoto;Transbordamento de poço de visita;Concluída;Roberto Silva;605.05;1.0;Não
+OS-202500167;22/11/2025;28/11/2025;Recife;Ibura;Esgoto;Entupimento de rede;Concluída;Fernanda Lima;306.83;;Não
+OS-202500006;22/11/2025;;Paulista;Maranguape I;Água;Rompimento de adutora;Em Andamento;Eduardo Ramos;181.33;;Não
+OS-202500108;22/11/2025;27/11/2025;Paulista;Pau Amarelo;Esgoto;Vazamento de esgoto;Concluída;Eduardo Ramos;518.88;5.0;Não
+OS-202500075;23/11/2025;;Recife;Boa Vista;Água;Falta d'água;Em Andamento;Patrícia Gomes;345.44;;Não
+OS-202500307;23/11/2025;02/12/2025;Petrolina;Vila Mocó;Água;Rompimento de adutora;Concluída;Ana Beatriz;544.36;;Não
+OS-202500014;24/11/2025;28/11/2025;Vitória de Santo Antão;Centro;Esgoto;Mau cheiro;Concluída;Marcos Vinícius;256.42;5.0;Não
+OS-202500185;24/11/2025;07/12/2025;Caruaru;Centro;Esgoto;Ligação irregular de esgoto;Concluída;Carlos Andrade;663.13;3.0;Não
+OS-202500246;25/11/2025;;Caruaru;Indianópolis;Esgoto;Transbordamento de poço de visita;Em Andamento;Ana Beatriz;410.41;;Não
+OS-202500217;28/11/2025;01/12/2025;Olinda;Peixinhos;Água;Rompimento de adutora;Concluída;Patrícia Gomes;107.04;3.0;Não
+OS-202500272;03/12/2025;06/12/2025;Vitória de Santo Antão;Centro;Água;Falta d'água;Concluída;Eduardo Ramos;423.5;;Não
+OS-202500133;03/12/2025;06/12/2025;Recife;Casa Amarela;Esgoto;Ligação irregular de esgoto;Concluída;Marcos Vinícius;550.48;;Sim
+OS-202500151;03/12/2025;07/12/2025;Vitória de Santo Antão;Duas Serras;Água;Ligação clandestina;Cancelada;Patrícia Gomes;0.0;;Não
+OS-202500121;05/12/2025;;Jaboatão dos Guararapes;Cavaleiro;Esgoto;Entupimento de rede;Em Andamento;Marcia Souza;245.9;;Não
+OS-202500235;05/12/2025;12/12/2025;Caruaru;Centro;Água;Falta d'água;Concluída;Patrícia Gomes;250.25;;Não
+OS-202500045;07/12/2025;12/12/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Água;Rompimento de adutora;Cancelada;Patrícia Gomes;0.0;;Não
+OS-202500020;09/12/2025;18/12/2025;Caruaru;Centro;Água;Baixa pressão;Concluída;Juliana Costa;166.16;2.0;Não
+OS-202500248;09/12/2025;10/12/2025;Vitória de Santo Antão;Centro;Esgoto;Entupimento de rede;Concluída;João Batista;386.2;4.0;Sim
+OS-202500029;09/12/2025;13/12/2025;Vitória de Santo Antão;Duas Serras;Esgoto;Vazamento de esgoto;Concluída;Pedro Henrique;312.81;5.0;Não
+OS-202500063;13/12/2025;;Igarassu;Centro;Esgoto;Ligação irregular de esgoto;Em Andamento;Marcia Souza;367.65;;Não
+OS-202500136;14/12/2025;22/12/2025;Olinda;Peixinhos;Água;Baixa pressão;Concluída;Roberto Silva;363.47;4.0;Sim
+OS-202500150;14/12/2025;27/12/2025;Cabo de Santo Agostinho;Gaibu;Água;Baixa pressão;Concluída;Fernanda Lima;415.44;3.0;Sim
+OS-202500176;14/12/2025;15/12/2025;Olinda;Amparo;Água;Vazamento no cavalete;Concluída;Fernanda Lima;171.39;2.0;Sim
+OS-202500255;17/12/2025;21/12/2025;Igarassu;Engenho Maranguape;Água;Vazamento na rede;Cancelada;Ana Beatriz;0.0;;Sim
+OS-202500153;17/12/2025;;Caruaru;Centro;Esgoto;Colapso de rede coletora;Em Andamento;Marcos Vinícius;226.73;;Não
+OS-202500008;17/12/2025;30/12/2025;Cabo de Santo Agostinho;Ponte dos Carvalhos;Esgoto;Vazamento de esgoto;Concluída;Ana Beatriz;568.0;4.0;Não
+OS-202500077;18/12/2025;21/12/2025;Garanhuns;Boa Vista;Água;Ligação clandestina;Concluída;Marcia Souza;505.57;4.0;Sim
+OS-202500202;19/12/2025;29/12/2025;Igarassu;Engenho Maranguape;Esgoto;Colapso de rede coletora;Concluída;Patrícia Gomes;417.3;4.0;Não
+OS-202500073;20/12/2025;24/12/2025;Paulista;Janga;Água;Qualidade da água;Concluída;Marcos Vinícius;469.3;4.0;Não
+OS-202500105;20/12/2025;31/12/2025;Caruaru;Kennedy;Água;Rompimento de adutora;Concluída;Fernanda Lima;251.06;3.0;Não
+OS-202500294;22/12/2025;24/12/2025;Olinda;Amparo;Água;Baixa pressão;Cancelada;Patrícia Gomes;0.0;;Não
+OS-202500132;22/12/2025;25/12/2025;Igarassu;Centro;Esgoto;Colapso de rede coletora;Concluída;Ana Beatriz;316.64;4.0;Não
+OS-202500267;22/12/2025;28/12/2025;Igarassu;Centro;Água;Qualidade da água;Concluída;Pedro Henrique;188.82;3.0;Não
+OS-202500152;24/12/2025;27/12/2025;Jaboatão dos Guararapes;Cavaleiro;Água;Ligação clandestina;Concluída;Roberto Silva;397.52;;Não
+OS-202500069;26/12/2025;;Cabo de Santo Agostinho;Gaibu;Água;Qualidade da água;Em Andamento;Marcia Souza;377.9;;Não
+OS-202500101;27/12/2025;;Olinda;Amparo;Esgoto;Colapso de rede coletora;Em Andamento;Carlos Andrade;401.84;;Não
+OS-202500221;27/12/2025;;Cabo de Santo Agostinho;Charneca;Água;Qualidade da água;Em Andamento;Pedro Henrique;445.15;;Não
+OS-202500066;29/12/2025;31/12/2025;Garanhuns;Boa Vista;Esgoto;Transbordamento de poço de visita;Concluída;Marcos Vinícius;546.9;4.0;Não

@@ -1,0 +1,277 @@
+================================================================================
+SPEC - ESPECIFICAÇÃO TÉCNICA E PLANO ÁGIL DE EXECUÇÃO
+Mini Projeto: Relatório de Ordens de Serviço de Saneamento Básico
+Integração Pentaho Data Integration (PDI) + Pentaho Report Designer (PRD)
+================================================================================
+
+1. METODOLOGIA
+--------------------------------------------------------------------------------
+Metodologia adotada : SCRUM adaptado para projeto individual/didático.
+Duração sugerida     : 5 sprints curtos (podem ser executados em 1 dia cada,
+                        ou conforme disponibilidade do aprendiz).
+Papéis               : Product Owner e Dev = o próprio aprendiz.
+                        Facilitador/Revisor = instrutor ou autoavaliação.
+Artefatos            : Backlog do Produto, Backlog da Sprint, Board Kanban
+                        (To Do / Doing / Done), Definition of Done (DoD).
+Cerimônias sugeridas : Planning (início de cada sprint), Daily (checklist
+                        pessoal), Review (demo do incremento), Retro (o que
+                        funcionou / o que travou / o que ajustar).
+
+
+2. ÉPICOS DO PRODUTO
+--------------------------------------------------------------------------------
+EPIC 1 - Preparação e Ingestão de Dados (PDI)
+EPIC 2 - Transformação e Enriquecimento de Dados (PDI)
+EPIC 3 - Orquestração via Job (PDI)
+EPIC 4 - Modelagem da Fonte de Dados no PRD
+EPIC 5 - Construção do Relatório (PRD) - layout, grupos, fórmulas, gráfico
+EPIC 6 - Parametrização, Formatação Condicional e Exportação
+EPIC 7 - Testes, Documentação e Entrega
+
+
+3. BACKLOG DO PRODUTO (PRODUCT BACKLOG) - VISÃO GERAL PRIORIZADA
+--------------------------------------------------------------------------------
+ID    | User Story                                              | Prioridade
+------|----------------------------------------------------------|----------
+US01  | Como aprendiz, quero carregar o Excel/CSV no PDI para    | Alta
+      | ter os dados brutos disponíveis para transformação.      |
+US02  | Como aprendiz, quero tratar tipos e nulos para evitar     | Alta
+      | erros nas etapas seguintes.                               |
+US03  | Como aprendiz, quero calcular o SLA em dias para medir   | Alta
+      | o tempo de atendimento das OS.                            |
+US04  | Como aprendiz, quero enriquecer as OS com região/         | Média
+      | cobertura via lookup de município.                        |
+US05  | Como aprendiz, quero gravar a saída tratada em uma base  | Alta
+      | (H2/SQLite) ou arquivo para o PRD consumir.                |
+US06  | Como aprendiz, quero orquestrar tudo via Job (.kjb) com   | Alta
+      | checagem de sucesso/erro.                                  |
+US07  | Como aprendiz, quero conectar o PRD à saída do PDI.       | Alta
+US08  | Como gestor (persona), quero ver um relatório agrupado   | Alta
+      | por região/município com subtotais.                       |
+US09  | Como gestor (persona), quero ver KPIs gerais no topo do  | Alta
+      | relatório (total de OS, custo total, SLA médio).           |
+US10  | Como gestor (persona), quero visualizar um gráfico de    | Média
+      | distribuição de OS por tipo de serviço/status.             |
+US11  | Como gestor (persona), quero filtrar o relatório por     | Média
+      | município e/ou período via parâmetro.                     |
+US12  | Como gestor (persona), quero identificar visualmente OS  | Média
+      | críticas (SLA estourado / canceladas).                     |
+US13  | Como aprendiz, quero exportar o relatório em PDF e Excel.| Baixa
+US14  | Como aprendiz, quero (opcional) um subrelatório de       | Baixa
+      | detalhe por município.                                     |
+
+
+4. SPRINTS
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+SPRINT 0 - Setup do Ambiente (curta, preparatória)
+--------------------------------------------------------------------------------
+Objetivo: preparar ambiente e insumos antes de abrir o PDI.
+
+Tarefas:
+  [ ] Instalar/validar PDI (Spoon) e PRD nas versões compatíveis.
+  [ ] Conferir driver JDBC do H2 (ou SQLite) disponível em ambas as ferramentas.
+  [ ] Posicionar os arquivos de dados sintéticos em uma pasta de projeto
+      (ex.: /projeto-saneamento/dados/).
+  [ ] Criar estrutura de pastas: /dados, /pdi, /prd, /docs, /export.
+  [ ] Abrir e inspecionar a planilha: abas "ordens_servico" e "municipios".
+
+Critério de aceite da sprint: ambiente aberto, arquivos no lugar, sem erros de
+abertura das ferramentas.
+
+
+--------------------------------------------------------------------------------
+SPRINT 1 - Ingestão e Limpeza (EPIC 1 + parte do EPIC 2) | US01, US02
+--------------------------------------------------------------------------------
+Objetivo: criar a transformação PDI base com leitura e limpeza dos dados.
+
+Tarefas:
+  [ ] Criar nova Transformação "tr_carga_os_saneamento.ktr".
+  [ ] Step "Microsoft Excel Input" (ou "Text file input" se optar por CSV)
+      apontando para a aba "ordens_servico".
+  [ ] Step "Select Values" para definir tipos corretos (Date, Number, String)
+      e renomear campos se necessário.
+  [ ] Step "Filter Rows" ou tratamento para registros com data_conclusao nula
+      (separar fluxo de OS "Em Andamento").
+  [ ] Step "Data Validator" (opcional) para checar valores fora do domínio
+      esperado em "status" e "tipo_servico".
+  [ ] Executar em modo preview e validar contagem de linhas (esperado ~320).
+
+Critério de aceite: transformação parcial roda sem erro e o preview mostra os
+dados tipados corretamente.
+
+
+--------------------------------------------------------------------------------
+SPRINT 2 - Enriquecimento e Cálculos (EPIC 2) | US03, US04
+--------------------------------------------------------------------------------
+Objetivo: adicionar os campos calculados e o enriquecimento por lookup.
+
+Tarefas:
+  [ ] Step "Microsoft Excel Input" adicional para a aba "municipios".
+  [ ] Step "Stream Lookup" unindo ordens_servico.municipio =
+      municipios.municipio, trazendo regiao, cobertura_agua_pct,
+      cobertura_esgoto_pct.
+  [ ] Step "Calculator" para "sla_dias" = data_conclusao - data_abertura
+      (considerar nulos das OS em andamento).
+  [ ] Step "Value Mapper" (ou "Filter Rows" em cascata) para classificar
+      "faixa_sla".
+  [ ] Step "Sort Rows" por município e data_abertura (organiza saída e
+      prepara para eventual Group By).
+  [ ] Testar com preview e conferir amostras de 5 a 10 linhas manualmente.
+
+Critério de aceite: campos sla_dias, faixa_sla, regiao e coberturas presentes
+e corretos na pré-visualização.
+
+
+--------------------------------------------------------------------------------
+SPRINT 3 - Persistência e Orquestração (EPIC 2 fim + EPIC 3) | US05, US06
+--------------------------------------------------------------------------------
+Objetivo: gravar a saída tratada e orquestrar via Job.
+
+Tarefas:
+  [ ] Step de saída: "Table Output" para H2/SQLite (tabela
+      "fato_os_saneamento") OU "Microsoft Excel Output"/"Text file output"
+      caso opte pela via arquivo.
+  [ ] Configurar conexão de banco no PDI (se optar por H2/SQLite) e testar.
+  [ ] Criar Job "jb_orquestra_saneamento.kjb".
+  [ ] Step "START" -> Step "Transformation" (chama a tr_carga_os_saneamento)
+      -> Step de checagem de resultado (Success/Failure).
+  [ ] Step de log: "Write to log" (ou gravação em arquivo de log) registrando
+      início/fim/erro da execução.
+  [ ] (Opcional) Step "Mail" simulando notificação em caso de erro.
+  [ ] Executar o Job completo (não só a transformação) e validar o resultado
+      fim a fim.
+
+Critério de aceite: Job executa do início ao fim, gera a saída no
+banco/arquivo, e o log registra sucesso.
+
+
+--------------------------------------------------------------------------------
+SPRINT 4 - Fonte de Dados e Layout Base no PRD (EPIC 4 + início EPIC 5)
+                                                        | US07, US08, US09
+--------------------------------------------------------------------------------
+Objetivo: conectar o PRD à saída do PDI e montar a estrutura do relatório.
+
+Tarefas:
+  [ ] Criar novo relatório no PRD: "rel_os_saneamento.prpt".
+  [ ] Criar Data Set: conexão JDBC (H2/SQLite) apontando para a tabela
+      "fato_os_saneamento", OU Data Set tipo CSV/Table apontando para o
+      arquivo gerado pelo PDI.
+  [ ] Escrever a query/seleção trazendo todos os campos necessários.
+  [ ] Montar bandas: Page Header (título + logotipo), Page Footer (nº de
+      página + data), Report Header (placeholder para KPIs), Report Footer.
+  [ ] Adicionar "Group" por regiao e sub-"Group" por municipio, com Group
+      Header (nome do grupo) e Group Footer (subtotal de OS e custo, usando
+      função de sumário "Sum"/"Count").
+  [ ] Adicionar o Details band exibindo os campos linha a linha (id_ordem,
+      data_abertura, tipo_servico, status, custo_reparo_rs, sla_dias).
+  [ ] Aplicar estilo visual: fonte corporativa, cores, linhas zebradas
+      (style-expression alternando cor de fundo por linha).
+
+Critério de aceite: relatório abre, conecta à fonte de dados sem erro e
+mostra os agrupamentos com subtotais corretos.
+
+
+--------------------------------------------------------------------------------
+SPRINT 5 - KPIs, Gráfico, Parâmetro e Formatação Condicional
+                                          (EPIC 5 fim + EPIC 6) | US09-US12
+--------------------------------------------------------------------------------
+Objetivo: enriquecer o relatório com os recursos avançados do PRD.
+
+Tarefas:
+  [ ] Criar campos calculados (Formula/OpenFormula) no Report Header para:
+      total de OS (=COUNT), custo total (=SUM), % concluídas, SLA médio.
+  [ ] Inserir elemento "Chart" (coluna ou pizza) no Report Header/Footer
+      usando os dados agregados por tipo_servico ou status.
+  [ ] Criar Parâmetro "p_municipio" (dropdown alimentado por query de
+      municípios distintos) e aplicar como filtro na query principal (WHERE
+      municipio = ${p_municipio} OR ${p_municipio} = 'Todos').
+  [ ] Criar Parâmetro de período (p_data_inicio / p_data_fim), se desejar
+      estender o filtro.
+  [ ] Refletir o(s) parâmetro(s) escolhido(s) no título do relatório via
+      fórmula concatenando texto + valor do parâmetro.
+  [ ] Aplicar "Style Expression" condicional: linhas com sla_dias > 15 ou
+      status = "Cancelada" destacadas (ex.: fundo vermelho claro / fonte
+      vermelha).
+  [ ] Testar geração com diferentes valores de parâmetro.
+
+Critério de aceite: KPIs corretos, gráfico renderiza, parâmetro filtra
+corretamente os dados, e a formatação condicional aparece nas linhas certas.
+
+
+--------------------------------------------------------------------------------
+SPRINT 6 - Exportação, Testes e Fechamento (EPIC 6 fim + EPIC 7) | US13, US14
+--------------------------------------------------------------------------------
+Objetivo: validar exportações, revisar qualidade e fechar a documentação.
+
+Tarefas:
+  [ ] Exportar o relatório em PDF e validar visualmente (paginação, quebras
+      de grupo, gráfico legível).
+  [ ] Exportar em Excel e validar se os valores batem com a fonte.
+  [ ] (Opcional/estender - US14) Criar Subreport de detalhe por município,
+      inserido no Group Footer de município.
+  [ ] Rodar checklist de Definition of Done (seção 6 deste documento).
+  [ ] Revisar nomes de steps/hops no PDI e de elementos no PRD (limpeza).
+  [ ] Atualizar este SPEC.txt marcando as tarefas concluídas.
+  [ ] Rodar sprint retro pessoal: o que foi mais difícil na integração
+      PDI -> PRD, o que replicar em projetos futuros.
+
+Critério de aceite: PDF e Excel exportados sem erro visual; checklist de DoD
+100% concluído.
+
+
+5. BOARD KANBAN SUGERIDO (colunas)
+--------------------------------------------------------------------------------
+  TO DO  ->  DOING  ->  EM REVISÃO  ->  DONE
+
+Regra simples: mover um card de "DOING" para "EM REVISÃO" somente quando a
+tarefa tiver sido testada (preview no PDI ou pré-visualização no PRD), nunca
+apenas "configurada".
+
+
+6. DEFINITION OF DONE (DoD) - CHECKLIST FINAL DO PROJETO
+--------------------------------------------------------------------------------
+  [ ] Transformação .ktr executa sem erros e sem steps "quebrados" (ícone de
+      erro no canvas).
+  [ ] Job .kjb orquestra a transformação e finaliza com status de sucesso.
+  [ ] Log de execução gerado (arquivo ou console) com timestamp de início/fim.
+  [ ] Fonte de dados do PRD conectada e testada (Preview Data ok).
+  [ ] Relatório contém: Page Header/Footer, Report Header/Footer, ao menos um
+      nível de agrupamento com subtotal, ao menos um gráfico, ao menos um
+      parâmetro funcional, ao menos uma formatação condicional.
+  [ ] KPIs do cabeçalho conferem com os dados de origem (validação manual em
+      uma amostra).
+  [ ] Exportação em PDF sem erros de layout (textos cortados, sobreposição).
+  [ ] Exportação em Excel funcional.
+  [ ] PRD.txt e SPEC.txt revisados e coerentes com o que foi de fato
+      implementado.
+
+
+7. GLOSSÁRIO RÁPIDO (RECURSOS PDI/PRD EXERCITADOS)
+--------------------------------------------------------------------------------
+PDI (Spoon):
+  - Microsoft Excel Input / Text File Input   -> leitura da fonte de dados
+  - Select Values                             -> tipagem e seleção de campos
+  - Filter Rows                               -> tratamento de nulos/condições
+  - Stream Lookup                             -> enriquecimento (join simples)
+  - Calculator                                -> campos derivados (SLA)
+  - Value Mapper                              -> classificação em faixas
+  - Sort Rows / Group By                      -> ordenação e agregações
+  - Table Output / Excel Output               -> persistência da saída
+  - Job (.kjb)                                -> orquestração e logging
+
+PRD (Report Designer):
+  - Data Set (JDBC/CSV/Table)                 -> conexão com a fonte
+  - Page Header/Footer, Report Header/Footer  -> estrutura do relatório
+  - Group Header/Footer                       -> agrupamento e subtotais
+  - Functions/Formula (OpenFormula)           -> KPIs e campos calculados
+  - Parameters                                -> filtros interativos
+  - Chart element                             -> visualização gráfica
+  - Style Expression                          -> formatação condicional
+  - Subreport                                 -> detalhamento aninhado
+  - Export to PDF/Excel/HTML                  -> distribuição do relatório
+
+================================================================================
+FIM DO DOCUMENTO
+================================================================================
