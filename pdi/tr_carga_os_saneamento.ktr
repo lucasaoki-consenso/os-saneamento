@@ -10,11 +10,6 @@
     <directory>/</directory>
     <parameters>
       <parameter>
-        <name>p_custo_rep</name>
-        <default_value>0,0</default_value>
-        <description/>
-      </parameter>
-      <parameter>
         <name>p_municipio</name>
         <default_value>Todos</default_value>
         <description/>
@@ -447,11 +442,11 @@
   <notepads>
   </notepads>
   <connection>
-    <name>conn_saneamento2</name>
+    <name>conn_saneamento</name>
     <server/>
     <type>H2</type>
     <access>Native</access>
-    <database>C:/estudo-pentaho/projetos/Painel de Ordens de Servico/dados/db_saneamento2</database>
+    <database>C:\estudo-pentaho\projetos\Painel de Ordens de Servico\dados\db_saneamento.mv</database>
     <port/>
     <username>sa</username>
     <password>Encrypted </password>
@@ -596,11 +591,6 @@
     </hop>
     <hop>
       <from>Filtrar Municipio Parametro</from>
-      <to>Filtrar Custo Parametro</to>
-      <enabled>Y</enabled>
-    </hop>
-    <hop>
-      <from>Filtrar Custo Parametro</from>
       <to>Filter rows 2</to>
       <enabled>Y</enabled>
     </hop>
@@ -639,7 +629,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1216</xloc>
+      <xloc>1072</xloc>
       <yloc>160</yloc>
       <draw>Y</draw>
     </GUI>
@@ -678,7 +668,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1328</xloc>
+      <xloc>1184</xloc>
       <yloc>160</yloc>
       <draw>Y</draw>
     </GUI>
@@ -717,7 +707,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1456</xloc>
+      <xloc>1312</xloc>
       <yloc>160</yloc>
       <draw>Y</draw>
     </GUI>
@@ -874,7 +864,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1328</xloc>
+      <xloc>1184</xloc>
       <yloc>48</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1033,7 +1023,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1216</xloc>
+      <xloc>1072</xloc>
       <yloc>256</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1077,7 +1067,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1328</xloc>
+      <xloc>1184</xloc>
       <yloc>256</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1121,7 +1111,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1456</xloc>
+      <xloc>1312</xloc>
       <yloc>256</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1137,7 +1127,7 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <send_true_to>Filtrar Custo Parametro</send_true_to>
+    <send_true_to>Filter rows 2</send_true_to>
     <send_false_to/>
     <compare>
       <condition>
@@ -1198,18 +1188,6 @@
         <name>p_municipio</name>
         <variable>${p_municipio}</variable>
         <type>String</type>
-        <format/>
-        <currency/>
-        <decimal/>
-        <group/>
-        <length>-1</length>
-        <precision>-1</precision>
-        <trim_type>none</trim_type>
-      </field>
-      <field>
-        <name>p_custo_rep</name>
-        <variable>${p_custo_rep}</variable>
-        <type>Number</type>
         <format/>
         <currency/>
         <decimal/>
@@ -1912,7 +1890,7 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1456</xloc>
+      <xloc>1312</xloc>
       <yloc>48</yloc>
       <draw>Y</draw>
     </GUI>
@@ -1982,14 +1960,14 @@
       <method>none</method>
       <schema_name/>
     </partitioning>
-    <connection>conn_saneamento2</connection>
+    <connection>conn_saneamento</connection>
     <schema/>
     <table>fato_os_saneamento</table>
     <commit>1000</commit>
-    <truncate>Y</truncate>
+    <truncate>N</truncate>
     <ignore_errors>N</ignore_errors>
     <use_batch>Y</use_batch>
-    <specify_fields>N</specify_fields>
+    <specify_fields>Y</specify_fields>
     <partitioning_enabled>N</partitioning_enabled>
     <partitioning_field/>
     <partitioning_daily>N</partitioning_daily>
@@ -2000,6 +1978,78 @@
     <return_keys>N</return_keys>
     <return_field/>
     <fields>
+      <field>
+        <column_name>id_ordem</column_name>
+        <stream_name>id_ordem</stream_name>
+      </field>
+      <field>
+        <column_name>data_abertura</column_name>
+        <stream_name>data_abertura</stream_name>
+      </field>
+      <field>
+        <column_name>data_conclusao</column_name>
+        <stream_name>data_conclusao</stream_name>
+      </field>
+      <field>
+        <column_name>municipio</column_name>
+        <stream_name>municipio</stream_name>
+      </field>
+      <field>
+        <column_name>bairro</column_name>
+        <stream_name>bairro</stream_name>
+      </field>
+      <field>
+        <column_name>tipo_servico</column_name>
+        <stream_name>tipo_servico</stream_name>
+      </field>
+      <field>
+        <column_name>tipo_ocorrencia</column_name>
+        <stream_name>tipo_ocorrencia</stream_name>
+      </field>
+      <field>
+        <column_name>status</column_name>
+        <stream_name>status</stream_name>
+      </field>
+      <field>
+        <column_name>tecnico_responsavel</column_name>
+        <stream_name>tecnico_responsavel</stream_name>
+      </field>
+      <field>
+        <column_name>custo_reparo_rs</column_name>
+        <stream_name>custo_reparo_rs</stream_name>
+      </field>
+      <field>
+        <column_name>avaliacao_cliente</column_name>
+        <stream_name>avaliacao_cliente</stream_name>
+      </field>
+      <field>
+        <column_name>reincidencia</column_name>
+        <stream_name>reincidencia</stream_name>
+      </field>
+      <field>
+        <column_name>sla_dias</column_name>
+        <stream_name>sla_dias</stream_name>
+      </field>
+      <field>
+        <column_name>cobertura_agua_pct</column_name>
+        <stream_name>cobertura_agua_pct</stream_name>
+      </field>
+      <field>
+        <column_name>cobertura_esgoto_pct</column_name>
+        <stream_name>cobertura_esgoto_pct</stream_name>
+      </field>
+      <field>
+        <column_name>regiao</column_name>
+        <stream_name>regiao</stream_name>
+      </field>
+      <field>
+        <column_name>p_municipio</column_name>
+        <stream_name>p_municipio</stream_name>
+      </field>
+      <field>
+        <column_name>faixa_sla</column_name>
+        <stream_name>faixa_sla</stream_name>
+      </field>
     </fields>
     <attributes/>
     <cluster_schema/>
@@ -2010,64 +2060,8 @@
       </output>
     </remotesteps>
     <GUI>
-      <xloc>1568</xloc>
+      <xloc>1424</xloc>
       <yloc>48</yloc>
-      <draw>Y</draw>
-    </GUI>
-  </step>
-  <step>
-    <name>Filtrar Custo Parametro</name>
-    <type>FilterRows</type>
-    <description/>
-    <distribute>Y</distribute>
-    <custom_distribution/>
-    <copies>1</copies>
-    <partitioning>
-      <method>none</method>
-      <schema_name/>
-    </partitioning>
-    <send_true_to>Filter rows 2</send_true_to>
-    <send_false_to/>
-    <compare>
-      <condition>
-        <negated>N</negated>
-        <conditions>
-          <condition>
-            <negated>N</negated>
-            <leftvalue>custo_reparo_rs</leftvalue>
-            <function>=</function>
-            <rightvalue>p_custo_rep</rightvalue>
-          </condition>
-          <condition>
-            <negated>N</negated>
-            <operator>OR</operator>
-            <leftvalue>p_custo_rep</leftvalue>
-            <function>&gt;</function>
-            <rightvalue/>
-            <value>
-              <name>constant</name>
-              <type>Number</type>
-              <text>0.0</text>
-              <length>-1</length>
-              <precision>-1</precision>
-              <isnull>N</isnull>
-              <mask>####0.0#########;-####0.0#########</mask>
-            </value>
-          </condition>
-        </conditions>
-      </condition>
-    </compare>
-    <attributes/>
-    <cluster_schema/>
-    <remotesteps>
-      <input>
-      </input>
-      <output>
-      </output>
-    </remotesteps>
-    <GUI>
-      <xloc>1072</xloc>
-      <yloc>256</yloc>
       <draw>Y</draw>
     </GUI>
   </step>
